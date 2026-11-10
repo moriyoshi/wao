@@ -1,0 +1,39 @@
+tzname=UTC-0500,UTC-0400 timezone=18000 daylight=1
+local 1704067200: 2023-12-31 19:00:00 wday=0 yday=364 isdst=0 gmtoff=-18000
+strftime: Sun Dec 31 19:00:00 2023 UTC-0500 -0500
+mktime=1704067200
+normalized: 2023-12-31 19:00:00 wday=0 yday=364 isdst=0 gmtoff=-18000
+local 1720000000: 2024-07-03 05:46:40 wday=3 yday=184 isdst=1 gmtoff=-14400
+strftime: Wed Jul  3 05:46:40 2024 UTC-0400 -0400
+mktime=1720000000
+normalized: 2024-07-03 05:46:40 wday=3 yday=184 isdst=1 gmtoff=-14400
+local 1710054000: 2024-03-10 03:00:00 wday=0 yday=69 isdst=1 gmtoff=-14400
+strftime: Sun Mar 10 03:00:00 2024 UTC-0400 -0400
+mktime=1710054000
+normalized: 2024-03-10 03:00:00 wday=0 yday=69 isdst=1 gmtoff=-14400
+local 1710057600: 2024-03-10 04:00:00 wday=0 yday=69 isdst=1 gmtoff=-14400
+strftime: Sun Mar 10 04:00:00 2024 UTC-0400 -0400
+mktime=1710057600
+normalized: 2024-03-10 04:00:00 wday=0 yday=69 isdst=1 gmtoff=-14400
+local 1730613600: 2024-11-03 01:00:00 wday=0 yday=307 isdst=0 gmtoff=-18000
+strftime: Sun Nov  3 01:00:00 2024 UTC-0500 -0500
+mktime=1730613600
+normalized: 2024-11-03 01:00:00 wday=0 yday=307 isdst=0 gmtoff=-18000
+local 1730617200: 2024-11-03 02:00:00 wday=0 yday=307 isdst=0 gmtoff=-18000
+strftime: Sun Nov  3 02:00:00 2024 UTC-0500 -0500
+mktime=1730617200
+normalized: 2024-11-03 02:00:00 wday=0 yday=307 isdst=0 gmtoff=-18000
+local -86400: 1969-12-30 19:00:00 wday=2 yday=363 isdst=0 gmtoff=-18000
+strftime: Tue Dec 30 19:00:00 1969 UTC-0500 -0500
+mktime=-86400
+normalized: 1969-12-30 19:00:00 wday=2 yday=363 isdst=0 gmtoff=-18000
+local 0: 1969-12-31 19:00:00 wday=3 yday=364 isdst=0 gmtoff=-18000
+strftime: Wed Dec 31 19:00:00 1969 UTC-0500 -0500
+mktime=0
+normalized: 1969-12-31 19:00:00 wday=3 yday=364 isdst=0 gmtoff=-18000
+isdst input -1: 1723703400
+result: 2024-08-15 02:30:00 wday=4 yday=227 isdst=1 gmtoff=0
+isdst input 0: 1723707000
+result: 2024-08-15 03:30:00 wday=4 yday=227 isdst=0 gmtoff=0
+isdst input 1: 1723703400
+result: 2024-08-15 02:30:00 wday=4 yday=227 isdst=1 gmtoff=0

@@ -1,0 +1,16 @@
+ctor 100 in b
+ctor 150 in a pulled member
+ctor 200 in a
+ctor 300 in b
+counter=84
+overridden=2 not_overridden=10
+weak undefined is null=1
+unreferenced archive member is null=1
+from_archive=77
+pair 0: 1 2 one
+pair 1: 3 4 data
+pair 2: 5 6 three
+table: 42 63 same slot=1
+tail=from data
+inline statics: 1 2 3
+template statics: 105 112

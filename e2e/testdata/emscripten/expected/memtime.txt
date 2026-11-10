@@ -1,0 +1,6 @@
+total=4032
+monotonic advanced=1
+sane wall clock=1
+gmtime=1971-01-01 00:00:00
+timegm=31536000
+mktime roundtrip=1

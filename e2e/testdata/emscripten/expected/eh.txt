@@ -1,0 +1,36 @@
+enter middle
+enter thrower
+leave thrower
+leave middle
+int 42
+enter middle
+enter thrower
+leave thrower
+leave middle
+exception runtime
+enter middle
+enter thrower
+leave thrower
+leave middle
+Base derived 7
+enter middle
+enter thrower
+leave thrower
+leave middle
+unknown, uncaught=0
+enter middle
+enter thrower
+leave thrower
+leave middle
+unknown, uncaught=0
+enter middle
+enter thrower
+leave thrower
+leave middle
+rethrow: 13
+rethrown saved
+enter member
+leave member
+caught constructor
+loop: 165834
+out_of_range

@@ -1,0 +1,10 @@
+dive: 42 at depth 0
+zero: 102
+inner: 11
+outer: -5
+callback: 9
+retry: 10
+stack: 7
+stack: 7
+stack: 7
+heap intact: 1

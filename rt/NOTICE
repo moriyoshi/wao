@@ -1,0 +1,10 @@
+wao runtime
+Copyright 2026 Moriyoshi Koizumi
+
+This product includes software developed by Moriyoshi Koizumi
+(https://github.com/moriyoshi/wao).
+
+Package emscripten is a Go port of the JavaScript runtime glue from
+Emscripten (https://emscripten.org), copyright 2010-2014 Emscripten authors,
+under the MIT License or the University of Illinois/NCSA Open Source
+License. The license is included in emscripten/EMSCRIPTEN-LICENSE.

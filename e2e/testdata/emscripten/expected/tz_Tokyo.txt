@@ -1,0 +1,39 @@
+tzname=UTC+0900,UTC+0900 timezone=-32400 daylight=0
+local 1704067200: 2024-01-01 09:00:00 wday=1 yday=0 isdst=0 gmtoff=32400
+strftime: Mon Jan  1 09:00:00 2024 UTC+0900 +0900
+mktime=1704067200
+normalized: 2024-01-01 09:00:00 wday=1 yday=0 isdst=0 gmtoff=32400
+local 1720000000: 2024-07-03 18:46:40 wday=3 yday=184 isdst=0 gmtoff=32400
+strftime: Wed Jul  3 18:46:40 2024 UTC+0900 +0900
+mktime=1720000000
+normalized: 2024-07-03 18:46:40 wday=3 yday=184 isdst=0 gmtoff=32400
+local 1710054000: 2024-03-10 16:00:00 wday=0 yday=69 isdst=0 gmtoff=32400
+strftime: Sun Mar 10 16:00:00 2024 UTC+0900 +0900
+mktime=1710054000
+normalized: 2024-03-10 16:00:00 wday=0 yday=69 isdst=0 gmtoff=32400
+local 1710057600: 2024-03-10 17:00:00 wday=0 yday=69 isdst=0 gmtoff=32400
+strftime: Sun Mar 10 17:00:00 2024 UTC+0900 +0900
+mktime=1710057600
+normalized: 2024-03-10 17:00:00 wday=0 yday=69 isdst=0 gmtoff=32400
+local 1730613600: 2024-11-03 15:00:00 wday=0 yday=307 isdst=0 gmtoff=32400
+strftime: Sun Nov  3 15:00:00 2024 UTC+0900 +0900
+mktime=1730613600
+normalized: 2024-11-03 15:00:00 wday=0 yday=307 isdst=0 gmtoff=32400
+local 1730617200: 2024-11-03 16:00:00 wday=0 yday=307 isdst=0 gmtoff=32400
+strftime: Sun Nov  3 16:00:00 2024 UTC+0900 +0900
+mktime=1730617200
+normalized: 2024-11-03 16:00:00 wday=0 yday=307 isdst=0 gmtoff=32400
+local -86400: 1969-12-31 09:00:00 wday=3 yday=364 isdst=0 gmtoff=32400
+strftime: Wed Dec 31 09:00:00 1969 UTC+0900 +0900
+mktime=-86400
+normalized: 1969-12-31 09:00:00 wday=3 yday=364 isdst=0 gmtoff=32400
+local 0: 1970-01-01 09:00:00 wday=4 yday=0 isdst=0 gmtoff=32400
+strftime: Thu Jan  1 09:00:00 1970 UTC+0900 +0900
+mktime=0
+normalized: 1970-01-01 09:00:00 wday=4 yday=0 isdst=0 gmtoff=32400
+isdst input -1: 1723656600
+result: 2024-08-15 02:30:00 wday=4 yday=227 isdst=0 gmtoff=0
+isdst input 0: 1723656600
+result: 2024-08-15 02:30:00 wday=4 yday=227 isdst=0 gmtoff=0
+isdst input 1: 1723656600
+result: 2024-08-15 02:30:00 wday=4 yday=227 isdst=1 gmtoff=0

@@ -1,0 +1,6 @@
+constructed before main
+alpha=1
+bravo=3
+charlie=2
+delta=0
+destroyed at exit

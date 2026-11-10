@@ -1,0 +1,7 @@
+zero one two three 
+op0(7) = 49
+op1(7) = -7
+op2(7) = 21
+direct = 15
+hits = 1
+heap 1

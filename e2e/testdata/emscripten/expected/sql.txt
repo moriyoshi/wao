@@ -1,0 +1,18 @@
+version 3.49.1
+journal_mode=delete
+grp=7 n=1177 total=735663.75 first=item-00013
+grp=6 n=1177 total=735442.5 first=item-00016
+grp=5 n=1177 total=735221.25 first=item-00002
+grp=10 n=1176 total=735075.0 first=item-00004
+grp=4 n=1177 total=735000.0 first=item-00005
+count(*)=5580
+sum(y)=24635751 max(y)=10002
+printf('%.6f %e %05d %s', 3.14159265, 1234.5, 42, hex(x'cafe'))=3.141593 1.234500e+03 00042 CAFE abs(-7)=7 length('héllo')=5 upper('abc')=ABC
+strftime('%Y-%m-%d %H:%M:%S', 86400 * 365 * 30, 'unixepoch')=1999-12-25 00:00:00 julianday('2000-01-01')=2451544.5
+count(*)=10000 round(avg(price), 4)=625.0
+body=the quick brown fox
+body=a quick look at wasm
+integrity_check=ok
+count(*)=10000 sum(id)=100000000
+database is non-trivial
+done

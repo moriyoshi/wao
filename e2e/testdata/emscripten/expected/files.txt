@@ -1,0 +1,8 @@
+after seek: line
+size=23 regular=1
+pread=5 data=first
+entry: b.txt
+cwd=/tmp/wao
+access=0
+open missing=-1 errno=No such file or directory
+gone=-1

@@ -1,0 +1,7 @@
+hello, Hello
+argv[0]=/tmp/g/hello.js
+argv[1]=Hello
+argv[2]=7
+WAO_TEST=(unset)
+float 3.142 1e+21 5.000000e-01
+read: a line
